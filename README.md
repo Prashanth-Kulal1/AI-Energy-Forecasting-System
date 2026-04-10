@@ -110,10 +110,9 @@ Contains:
 ![Full Graph](images/result.png)
 
 
-Graph showing:
-
-* Actual vs Predicted energy consumption
-
+### Graph showing:
+### Actual vs Predicted energy consumption
+![Full Graph](images/result_zoomed.png)
 ---
 
 ## 🚀 How to Run
